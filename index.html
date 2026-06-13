@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Banter — Privacy Policy</title>
+<style>
+  :root { color-scheme: light dark; }
+  body {
+    font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    max-width: 720px; margin: 0 auto; padding: 40px 22px 80px; color: #1a1a1a;
+  }
+  @media (prefers-color-scheme: dark) { body { background: #131210; color: #ede8dc; } a { color: #a6cc00; } }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  h2 { font-size: 19px; margin-top: 34px; }
+  .updated { color: #888; font-size: 14px; margin-bottom: 28px; }
+  .lede { font-weight: 600; }
+  ul { padding-left: 22px; }
+  code { background: rgba(127,127,127,.18); padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>Banter — Privacy Policy</h1>
+<p class="updated">Last updated: June 13, 2026</p>
+
+<p>Banter (“the app,” “we,” “us”) is a collection of social party games. This policy
+explains what data the app handles. We’ve kept it short because the app collects very
+little.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li><strong>No account, no login, no email or password.</strong> You don’t sign up.</li>
+  <li><strong>No ads, no third-party advertising or tracking SDKs.</strong> We don’t sell
+  or share your data, and there are no analytics trackers.</li>
+  <li>The only thing tied to you is a <strong>username and avatar</strong> you choose for
+  online play, plus a random per-device ID.</li>
+</ul>
+
+<h2>What we collect and why</h2>
+<p><strong>Username and avatar (online play only).</strong> When you choose to play online,
+you pick a username and emoji avatar. These are stored on our backend (Supabase) so other
+players in your room can see who’s who, and so usernames stay unique. They are not linked
+to your real identity, email, or phone number.</p>
+<p><strong>A random device ID.</strong> The first time you play online, the app creates an
+anonymous identifier for your device (via Supabase anonymous authentication). It contains
+no personal information and is used only to recognize your device as the same player across
+sessions.</p>
+<p><strong>Room and gameplay data (online play only).</strong> While you’re in an online
+room, your chosen name, avatar, and in-game actions (votes, answers, drawings, guesses) are
+sent to other players in that room in real time so the game works. This room data is
+<strong>ephemeral</strong> — it is not stored after the game ends.</p>
+<p><strong>Microphone (Sound Off game only).</strong> The Sound Off game records short voice
+clips using your microphone, with your permission. In the current build these clips stay on
+your device and are deleted when the game ends; they are not uploaded.</p>
+<p><strong>Optional AI judging (Same Brain game).</strong> Same Brain can optionally use an
+AI service (Anthropic) to judge whether two players’ answers match. This is <strong>off by
+default</strong>. If you turn it on by adding your own API key in Settings, the two short
+answers and the prompt for that round are sent to Anthropic for judging. With no key
+configured, nothing is sent and the game judges answers on your device.</p>
+
+<h2>What we do NOT collect</h2>
+<ul>
+  <li>No real name, email address, phone number, or contacts.</li>
+  <li>No location data.</li>
+  <li>No advertising identifiers; no cross-app or cross-site tracking.</li>
+  <li>No payment information (the app is free during beta).</li>
+</ul>
+
+<h2>Where data is stored</h2>
+<p>Usernames and avatars are stored with <strong>Supabase</strong>, our backend provider,
+which hosts data on its cloud infrastructure. Real-time room data passes through Supabase
+but is not persisted after a game.</p>
+
+<h2>Children</h2>
+<p>Banter is intended for a general audience and is not directed at children under 13. Some
+optional content (“Spicy” prompts) is gated for ages 18+. We do not knowingly collect
+personal information from children.</p>
+
+<h2>Your choices</h2>
+<ul>
+  <li>You can play <strong>pass-and-play</strong> (everyone on one device) entirely offline,
+  with no data sent anywhere.</li>
+  <li>You can change or stop using your online username at any time.</li>
+  <li>You can decline the microphone permission; only Sound Off needs it.</li>
+</ul>
+
+<h2>Beta software</h2>
+<p>Banter is currently distributed for testing via Apple TestFlight. Apple collects its own
+diagnostic and usage data through TestFlight under
+<a href="https://www.apple.com/legal/privacy/">Apple’s Privacy Policy</a>.</p>
+
+<h2>Changes to this policy</h2>
+<p>We may update this policy as the app evolves (for example, when online audio features
+ship). Material changes will be reflected by the “Last updated” date above.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy or your data: <strong>nhr245@nyu.edu</strong></p>
+</body>
+</html>
